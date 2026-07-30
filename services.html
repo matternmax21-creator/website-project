@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Services &amp; Pricing | Golden Nails &amp; Spa</title>
+<meta name="description" content="Full service menu and pricing for Golden Nails &amp; Spa in Tempe, AZ — manicures, pedicures, dip powder, gel-x, acrylics, and nail art." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:title" content="Services & Pricing | Golden Nails & Spa" />
+<meta property="og:description" content="Full service menu and pricing — manicures, pedicures, dip powder, gel-x, acrylics, and nail art." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>
+  (function () {
+    try {
+      var saved = JSON.parse(localStorage.getItem('gn-prefs') || '{}');
+      document.documentElement.dataset.theme = saved.colorMode === 'light' ? 'light' : 'dark';
+    } catch (e) {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  })();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/entries/services.jsx"></script>
+</body>
+</html>
