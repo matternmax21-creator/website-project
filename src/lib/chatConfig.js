@@ -39,24 +39,25 @@ export const CHAT_CONFIG = {
   ],
 
   // UI copy, per language. Add more locale keys as needed.
+  // Note: the panel header shows `businessName` above automatically — no
+  // need to repeat it here. Use "{phone}" in `error` and it's swapped for
+  // the `phone` value above at render time.
   labels: {
     en: {
       bubbleLabel: 'Chat with us',
-      panelTitle: 'Golden Nails & Spa',
       greeting: "Hi! I'm here to help with questions about services, pricing, or booking. What can I help you with?",
       placeholder: 'Type a message…',
       send: 'Send',
       leadConfirmation: "Thanks — we've got your info and will be in touch soon.",
-      error: "Something went wrong sending that. Please try again, or call us at (480) 730-0040."
+      error: 'Something went wrong sending that. Please try again, or call us at {phone}.'
     },
     es: {
       bubbleLabel: 'Chatea con nosotros',
-      panelTitle: 'Golden Nails & Spa',
       greeting: '¡Hola! Estoy aquí para ayudarte con preguntas sobre servicios, precios o reservas. ¿En qué puedo ayudarte?',
       placeholder: 'Escribe un mensaje…',
       send: 'Enviar',
       leadConfirmation: 'Gracias — ya tenemos tu información y te contactaremos pronto.',
-      error: 'Algo salió mal al enviar eso. Intenta de nuevo, o llámanos al (480) 730-0040.'
+      error: 'Algo salió mal al enviar eso. Intenta de nuevo, o llámanos al {phone}.'
     }
   }
 };

@@ -6,6 +6,7 @@ const ENDPOINT = CHAT_CONFIG.apiEndpoint || '/api/chat';
 
 export default function ChatAssistant({ lang = 'en' }) {
   const labels = CHAT_CONFIG.labels[lang] || CHAT_CONFIG.labels.en;
+  const errorText = labels.error.replace('{phone}', CHAT_CONFIG.phone);
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([{ role: 'assistant', content: labels.greeting }]);
   const [input, setInput] = useState('');
@@ -41,7 +42,7 @@ export default function ChatAssistant({ lang = 'en' }) {
       setMessages((prev) => [...prev, { role: 'assistant', content: data.reply }]);
       if (data.leadCaptured) setLeadCaptured(true);
     } catch {
-      setError(labels.error);
+      setError(errorText);
     } finally {
       setSending(false);
     }
@@ -52,9 +53,9 @@ export default function ChatAssistant({ lang = 'en' }) {
   return (
     <div className="chat-widget">
       {open ? (
-        <div className="chat-panel" role="dialog" aria-label={labels.panelTitle}>
+        <div className="chat-panel" role="dialog" aria-label={CHAT_CONFIG.businessName}>
           <div className="chat-panel-header">
-            <span>{labels.panelTitle}</span>
+            <span>{CHAT_CONFIG.businessName}</span>
             <button type="button" className="chat-icon-btn" onClick={() => setOpen(false)} aria-label="Close chat">
               <CloseIcon />
             </button>
