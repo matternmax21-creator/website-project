@@ -1,4 +1,5 @@
 import { SITE, NAV, FOOTER } from '../lib/site.js';
+import ChatAssistant from './ChatAssistant.jsx';
 
 const SERVICE_LINKS = {
   en: ['Manicures', 'Pedicures', 'Acrylic & Gel-X', 'Dip Powder', 'Nail Art'],
@@ -11,6 +12,7 @@ export default function SiteFooter({ lang }) {
   const year = new Date().getFullYear();
 
   return (
+    <>
     <footer className="site-footer">
       <div className="site-footer-grid">
         <div>
@@ -78,5 +80,7 @@ export default function SiteFooter({ lang }) {
         </div>
       </div>
     </footer>
+    <ChatAssistant lang={lang} />
+    </>
   );
 }
