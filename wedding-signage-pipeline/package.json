@@ -1,0 +1,15 @@
+{
+  "name": "wedding-signage-pipeline",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Text-in-design-out pipeline for wedding signage: SVG generator -> PNG -> Etsy listing copy (Anthropic) -> Printify draft product.",
+  "scripts": {
+    "start": "node generate.js run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "dotenv": "^16.4.5",
+    "sharp": "^0.35.3"
+  }
+}
